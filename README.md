@@ -27,7 +27,7 @@ Open-Source Contribution Helper - Understand, visualize, and contribute to GitHu
 
 1. Clone the repository:
 ```bash
-git https://github.com/OSAMAGHAFFARTKOJL/GPT_5-Hackathon
+git https://github.com/codewithAnzar/Code-Compass
 cd code-compass
 ```
 
